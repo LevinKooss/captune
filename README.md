@@ -8,6 +8,14 @@ It focuses on clean UX, accessibility, and safe server-side API handling.
 
 ---
 
+### Preview
+
+| Input Screen | Result Screen |
+| ------------- | -------------- |
+| ![Captune Form](./public/captune-form.png) | ![Captune Result](./public/captune-result.png) |
+
+---
+
 ## ✨ Features
 
 - Platform-specific tones for Instagram, TikTok, and LinkedIn  
